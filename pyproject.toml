@@ -64,7 +64,7 @@ dev = [
     "pytest>=9.2.0",
     # SQLAlchemy lets the suite run against in-memory SQLite while production
     # uses Postgres, so storage is covered without a database in CI.
-    "aiosqlite>=0.20",
+    "aiosqlite>=0.22.1",
     "asgi-lifespan>=2.1",
     # Alembic stamps migrations in UTC, and Python's zoneinfo has no system
     # tz database on Windows. Without this, `alembic revision` fails there
